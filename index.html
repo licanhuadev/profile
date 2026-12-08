@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Canhua Li — AI Agents & Evaluation Engineer</title>
+  <meta name="description" content="Canhua Li: senior engineer who builds enterprise AI agents and proves they work. 10 years at Microsoft across Copilot agents, Viva Goals, WSL, and WinUI.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top">Canhua Li</a>
+    <ul>
+      <li><a href="#impact">Impact</a></li>
+      <li><a href="#work">Work</a></li>
+      <li><a href="#now">Now</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main id="top">
+  <header class="hero wrap">
+    <p class="eyebrow">Senior Software Engineer · AI Agents & Evaluation</p>
+    <h1>I build enterprise AI agents,<br>and prove they work.</h1>
+    <p class="lede">
+      I've shipped Microsoft 365 Copilot agents end to end. I also built the evaluation, telemetry,
+      and AI-assisted analysis tooling that shows where agent quality actually breaks.
+      Before that I spent 10 years as a senior developer at Microsoft, shipping Windows, WSL, WinUI,
+      React Native for Windows, and Viva Goals. Seattle, WA.
+    </p>
+    <div class="cta">
+      <a class="btn primary" href="mailto:licanhua@live.com">Contact me</a>
+      <a class="btn" href="https://www.linkedin.com/in/licanhua">LinkedIn</a>
+      <a class="btn" href="https://github.com/licanhua">GitHub</a>
+      <a class="btn" href="https://github.com/MyNewWish">MyNewWish</a>
+    </div>
+  </header>
+
+  <section id="impact" class="wrap">
+    <h2>Impact at a glance</h2>
+    <p class="section-sub">Measured results from the Copilot, Agents &amp; Platform team at Microsoft.</p>
+    <div class="metrics">
+      <div class="metric">
+        <div class="num">80% → 95%</div>
+        <div class="label">Workforce Insights agent accuracy and eval pass rate</div>
+      </div>
+      <div class="metric">
+        <div class="num">10,000s</div>
+        <div class="label">agent requests per day, available to all Microsoft enterprise customers</div>
+      </div>
+      <div class="metric">
+        <div class="num">1–2d → 1h</div>
+        <div class="label">per eval investigation (1–2 days down to about 1 hour), using AI agent skills I built</div>
+      </div>
+      <div class="metric">
+        <div class="num">Weekly</div>
+        <div class="label">upstream regressions caught by my AI quality dashboard</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="work" class="wrap">
+    <h2>Selected work</h2>
+    <p class="section-sub">What I built, and what changed because of it.</p>
+    <div class="cards">
+
+      <article class="card">
+        <h3>Workforce Insights agent</h3>
+        <p class="meta">Microsoft 365 Copilot</p>
+        <ul class="tags"><li>AI orchestration</li><li>Backend</li><li>Prompt tuning</li></ul>
+        <p>Backend and AI orchestration work: agent logic, API integrations, prompt tuning, and hallucination mitigation. I was on an 8-engineer team working with infrastructure and backend teams.</p>
+        <p class="result"><strong>80% → 95%</strong> accuracy and pass rate. Available to all Microsoft enterprise customers, serving <strong>tens of thousands</strong> of requests per day.</p>
+      </article>
+
+      <article class="card">
+        <h3>Employee Self-Service Agent</h3>
+        <p class="meta">Microsoft 365 Copilot</p>
+        <ul class="tags"><li>LLM-as-judge</li><li>Golden queries</li><li>Cross-team</li></ul>
+        <p>I started as the packaging owner and expanded to drive quality and integration across 5 teams. I built the test infrastructure with LLM-as-judge evaluation and golden queries, and I was the dev contact for the first customer.</p>
+        <p class="result">Private preview <strong>shipped on schedule</strong> in early 2025. The agent opened to all Microsoft employees in 2025 and is now <strong>available to all customers</strong>.</p>
+      </article>
+
+      <article class="card">
+        <h3>Finding the real root cause</h3>
+        <p class="meta">LLM evaluation</p>
+        <ul class="tags"><li>Eval analysis</li><li>Data-driven decisions</li></ul>
+        <p>The team believed agent failures came from dropped constraints. I analyzed a 200-query, assertion-based eval suite that runs twice a day (about 70 GB of logs a week). The real problem turned out to be the opposite: the agent was adding constraints users never asked for.</p>
+        <p class="result">Only <strong>10%</strong> of failures matched the assumed cause. The analysis <strong>stopped the shipment</strong> of a fix that would only have added complexity.</p>
+      </article>
+
+      <article class="card">
+        <h3>AI quality dashboard</h3>
+        <p class="meta">Telemetry + evaluation</p>
+        <ul class="tags"><li>Observability</li><li>Release health</li></ul>
+        <p>The dashboard joins production telemetry with eval results and lets you drill down by model version, feature, scenario, query, and release.</p>
+        <p class="result">It became the <strong>primary tool</strong> for monitoring AI quality and release health. Leadership and <strong>10+ people</strong> use it daily, and it catches upstream regressions <strong>more than once a week</strong>.</p>
+      </article>
+
+      <article class="card">
+        <h3>Claude Code &amp; Copilot skills for eval analysis</h3>
+        <p class="meta">AI-assisted engineering</p>
+        <ul class="tags"><li>Claude Code</li><li>Agent skills</li></ul>
+        <p>These agent skills synthesize findings from hundreds of GB of eval logs. They surface every failure, not just a sample.</p>
+        <p class="result">Each investigation dropped from <strong>1–2 days to about 1 hour</strong>. <strong>3 data scientists and 5 developers</strong> use the skills to validate models, prompts, and major changes before shipping.</p>
+      </article>
+
+      <article class="card">
+        <h3>Viva Goals Azure DevOps extension</h3>
+        <p class="meta">Full stack · 2022–2024</p>
+        <ul class="tags"><li>Ruby</li><li>Full stack</li><li>Public release</li></ul>
+        <p>I led the design, full-stack delivery, and public release of the extension. It brings OKR alignment and check-ins into Azure DevOps work items. I also led, designed, and built the platform behind in-product, email, and Teams notifications.</p>
+        <p class="result"><a href="https://learn.microsoft.com/en-us/viva/goals/azure-devops-extension">Live on the Visual Studio Marketplace →</a></p>
+      </article>
+
+      <article class="card">
+        <h3>WSL ↔ File Explorer integration</h3>
+        <p class="meta">Windows · 2020</p>
+        <ul class="tags"><li>Kernel debugging</li><li>Cross-org</li></ul>
+        <p>Users had requested this feature for a year, but it was never scheduled. I drove it across the Shell and Kernel teams and used kernel debugging to fix eager distro launches and cross-domain errors.</p>
+        <p class="result"><strong>Shipped</strong>: users can browse Linux file systems natively in File Explorer.</p>
+      </article>
+
+      <article class="card">
+        <h3>React Native for Windows &amp; WinUI</h3>
+        <p class="meta">Windows developer platform · 2017–2022</p>
+        <ul class="tags"><li>C++</li><li>C#</li><li>JavaScript</li><li>Open source</li></ul>
+        <p>For <a href="https://github.com/microsoft/react-native-windows">React Native for Windows</a>, I built its first JavaScript E2E test framework and added W3C support to WinAppDriver. For <a href="https://github.com/microsoft/microsoft-ui-xaml">WinUI</a>, I shipped NavigationView, Acrylic, Reveal, and the Japanese-era CalendarView.</p>
+        <p class="result">These features shipped in <strong>Windows 10 and 11</strong>. I also contributed to early <a href="https://github.com/microsoft/AdaptiveCards">Adaptive Cards</a> development.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section id="now" class="wrap">
+    <h2>Now: MyNewWish LLC</h2>
+    <p class="section-sub">I founded MyNewWish LLC in November 2026 to prototype and ship products built with AI coding agents.</p>
+    <div class="cards">
+      <article class="card">
+        <h3><a href="https://github.com/MyNewWish">comfy-gateway</a></h3>
+        <p class="meta">Python · open source</p>
+        <ul class="tags"><li>MCP server</li><li>OpenAI-compatible API</li><li>Generative media</li></ul>
+        <p>comfy-gateway exposes local ComfyUI workflows as an OpenAI-compatible API and an MCP server, so any agent can generate and edit images, video, and audio.</p>
+      </article>
+      <article class="card">
+        <h3>YouTube channels</h3>
+        <p class="meta">Content</p>
+        <p><a href="https://www.youtube.com/@TheAIEngineerInterview">The AI Engineer Interview</a> covers AI engineering and interview preparation.</p>
+        <p><a href="https://www.youtube.com/@KidsBedtimePictureBookStories">Kids' Bedtime Picture Book Stories</a> is a channel of picture-book stories for bedtime.</p>
+        <p class="result">I've also built ad-free browser games and a HackerRank-style Python practice tool, both on <a href="https://github.com/MyNewWish">GitHub</a>.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="experience" class="wrap">
+    <h2>Experience</h2>
+    <ol class="timeline">
+      <li>
+        <h3>Founder · MyNewWish LLC</h3>
+        <div class="when">Nov 2026 – Present · Self-employed</div>
+      </li>
+      <li>
+        <h3>Senior Software Engineer · Microsoft, Copilot, Agents &amp; Platform</h3>
+        <div class="when">Sep 2024 – Oct 2026 · Redmond, WA</div>
+        <ul>
+          <li>Enterprise AI agents (Workforce Insights, Employee Self-Service), LLM evaluation, and quality tooling.</li>
+        </ul>
+      </li>
+      <li>
+        <h3>Senior Software Engineer (Full Stack) · Microsoft, Viva Goals</h3>
+        <div class="when">Sep 2022 – Sep 2024</div>
+        <ul><li>Azure DevOps extension and the notifications platform (Ruby, full stack).</li></ul>
+      </li>
+      <li>
+        <h3>Senior Software Engineer · Microsoft, Windows, WSL &amp; Developer Platform</h3>
+        <div class="when">Mar 2017 – 2022</div>
+        <ul><li>WSL, WinUI, React Native for Windows, Adaptive Cards, and Windows reverse integration (50+ engineers across 5 teams).</li></ul>
+      </li>
+      <li>
+        <h3>Software Engineer in Test · Egencia (an Expedia company)</h3>
+        <div class="when">Aug 2015 – Mar 2017</div>
+        <ul><li>Backend expense service, plus test automation strategy for booking and checkout.</li></ul>
+      </li>
+      <li>
+        <h3>Earlier · Yahoo, Alcatel-Lucent, CIeNet (Motorola contractor), Datang Mobile</h3>
+        <div class="when">2003 – 2014 · Beijing</div>
+        <ul><li>Test automation, performance engineering, and Linux performance tuning for large-scale distributed, telecom, and embedded systems.</li></ul>
+      </li>
+    </ol>
+  </section>
+
+  <section id="skills" class="wrap">
+    <h2>Skills</h2>
+    <div class="skills">
+      <div class="card">
+        <h3>AI &amp; agents</h3>
+        <ul class="tags">
+          <li>Agent orchestration</li><li>MCP servers</li><li>OpenAI-compatible APIs</li>
+          <li>Prompt engineering</li><li>LLM-as-judge</li><li>Golden queries</li>
+          <li>Hallucination mitigation</li><li>Text-to-SQL</li><li>Claude Code</li><li>GitHub Copilot</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Engineering</h3>
+        <ul class="tags">
+          <li>C#</li><li>Python</li><li>C++</li><li>TypeScript</li><li>JavaScript</li><li>Ruby</li><li>Java</li>
+          <li>React</li><li>Node.js</li><li>Azure</li><li>Docker</li><li>Kubernetes</li><li>Linux</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Quality &amp; domains</h3>
+        <ul class="tags">
+          <li>Quality dashboards</li><li>Telemetry</li><li>E2E automation</li><li>Performance engineering</li>
+          <li>Backend</li><li>Frontend</li><li>Kernel / OS</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer id="contact">
+  <div class="wrap">
+    <div class="links">
+      <a href="mailto:licanhua@live.com">licanhua@live.com</a>
+      <a href="https://www.linkedin.com/in/licanhua">LinkedIn</a>
+      <a href="https://github.com/licanhua">github.com/licanhua</a>
+      <a href="https://github.com/licanhuadev">github.com/licanhuadev</a>
+      <a href="https://github.com/MyNewWish">github.com/MyNewWish</a>
+      <a href="https://licanhua.github.io/">Blog</a>
+    </div>
+    <div>© 2026 Canhua Li</div>
+  </div>
+</footer>
+
+</body>
+</html>
