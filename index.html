@@ -50,9 +50,9 @@
         <h2 id="levels-title">Level select</h2>
         <p class="section-sub">Everything here shipped and is public. Follow the trail from today back to where it started in 2017. Pick an island to open it.</p>
       </div>
-      <div class="xp" aria-label="Progress: 6 levels cleared, 1 in progress">
-        <div class="xp-label"><span>XP</span><span>6 / 7 cleared</span></div>
-        <div class="xp-bar"><span style="width: 86%"></span></div>
+      <div class="xp" aria-label="Progress: 7 levels cleared, 1 in progress">
+        <div class="xp-label"><span>XP</span><span>7 / 8 cleared</span></div>
+        <div class="xp-bar"><span style="width: 88%"></span></div>
       </div>
     </div>
 
@@ -60,22 +60,26 @@
       <button type="button" class="chip active" data-filter="all">All</button>
       <button type="button" class="chip" data-filter="ai">AI &amp; agents</button>
       <button type="button" class="chip" data-filter="fullstack">Full stack</button>
+      <button type="button" class="chip" data-filter="py">Python</button>
       <button type="button" class="chip" data-filter="ts">TypeScript</button>
+      <button type="button" class="chip" data-filter="js">JavaScript</button>
       <button type="button" class="chip" data-filter="cpp">C++</button>
+      <button type="button" class="chip" data-filter="cs">C#</button>
+      <button type="button" class="chip" data-filter="ruby">Ruby</button>
     </div>
 
     <div class="map" id="level-map">
       <svg class="trail" aria-hidden="true"><path d=""/></svg>
       <ol class="islands">
 
-        <li class="level w4 current" data-tags="ai">
-          <div class="node"><span>7</span></div>
+        <li class="level w4 current" data-tags="ai ts py">
+          <div class="node"><span>8</span></div>
           <div class="tile">
             <div class="tile-top"><span class="world">World 4 · AI studio</span><span class="badge-live">Now playing</span></div>
             <h3>AI-made YouTube channels</h3>
             <p class="years">2026 – now</p>
             <p>A demo of using AI and agents to create and deliver digital content.</p>
-            <ul class="tags"><li>AI agents</li><li>Generative media</li></ul>
+            <ul class="tags"><li>AI agents</li><li>TypeScript</li><li>Python</li></ul>
             <div class="play-list">
               <a class="play" href="https://www.youtube.com/@KidsBedtimePictureBookStories">▶ Kids Bedtime Picture Book Stories</a>
               <a class="play" href="https://www.youtube.com/@DoodleFamilySingAlong">▶ Doodle Family Sing Along</a>
@@ -85,11 +89,11 @@
         </li>
 
         <li class="level w3" data-tags="ai">
-          <div class="node"><span>6</span></div>
+          <div class="node"><span>7</span></div>
           <div class="tile">
             <div class="tile-top"><span class="world">World 3 · AI agents</span><span class="stars" aria-label="Cleared">★★★</span></div>
             <h3>Workforce Insights Agent</h3>
-            <p class="years">2024 – 2026</p>
+            <p class="years">2025 – 2026</p>
             <p>A Copilot agent that answers questions about an organization. Accuracy went from 80% to 95%, and it serves tens of thousands of requests a day.</p>
             <ul class="tags"><li>AI agent</li><li>Backend</li></ul>
             <a class="play" href="https://learn.microsoft.com/en-us/copilot/manage/workforce-insights-agent">▶ Play · Microsoft Learn</a>
@@ -97,19 +101,19 @@
         </li>
 
         <li class="level w3" data-tags="ai">
-          <div class="node"><span>5</span></div>
+          <div class="node"><span>6</span></div>
           <div class="tile">
             <div class="tile-top"><span class="world">World 3 · AI agents</span><span class="stars" aria-label="Cleared">★★★</span></div>
             <h3>Employee Self-Service Agent</h3>
-            <p class="years">2024 – 2026</p>
+            <p class="years">2024 – 2025</p>
             <p>A Microsoft 365 Copilot agent for HR and IT help. I built its LLM-as-judge test infrastructure and drove quality across 5 teams.</p>
             <ul class="tags"><li>AI agent</li><li>LLM eval</li></ul>
             <a class="play" href="https://learn.microsoft.com/en-us/copilot/employee-self-service/declarative-agent-overview">▶ Play · Microsoft Learn</a>
           </div>
         </li>
 
-        <li class="level w2" data-tags="fullstack">
-          <div class="node"><span>4</span></div>
+        <li class="level w2" data-tags="fullstack ruby">
+          <div class="node"><span>5</span></div>
           <div class="tile">
             <div class="tile-top"><span class="world">World 2 · Full stack</span><span class="stars" aria-label="Cleared">★★★</span></div>
             <h3>Viva Goals</h3>
@@ -121,7 +125,7 @@
         </li>
 
         <li class="level w1" data-tags="ts">
-          <div class="node"><span>3</span></div>
+          <div class="node"><span>4</span></div>
           <div class="tile">
             <div class="tile-top"><span class="world">World 1 · Windows</span><span class="stars" aria-label="Cleared">★★★</span></div>
             <h3>Adaptive Cards</h3>
@@ -132,19 +136,31 @@
           </div>
         </li>
 
-        <li class="level w1" data-tags="cpp ts">
+        <li class="level w1" data-tags="cpp">
+          <div class="node"><span>3</span></div>
+          <div class="tile">
+            <div class="tile-top"><span class="world">World 1 · Windows</span><span class="stars" aria-label="Cleared">★★★</span></div>
+            <h3>WSL ↔ File Explorer</h3>
+            <p class="years">2020</p>
+            <p>Users had asked for it for a year. I drove it across the Shell and Kernel teams and used kernel debugging to ship Linux files in File Explorer.</p>
+            <ul class="tags"><li>C++</li><li>Kernel / OS</li></ul>
+            <a class="play" href="https://learn.microsoft.com/en-us/windows/wsl/filesystems">▶ Play · Microsoft Learn</a>
+          </div>
+        </li>
+
+        <li class="level w1" data-tags="cpp ts js">
           <div class="node"><span>2</span></div>
           <div class="tile">
             <div class="tile-top"><span class="world">World 1 · Windows</span><span class="stars" aria-label="Cleared">★★★</span></div>
             <h3>React Native for Windows</h3>
             <p class="years">2019 – 2020</p>
             <p>I built its first JavaScript E2E test framework and added W3C support to WinAppDriver.</p>
-            <ul class="tags"><li>C++</li><li>TypeScript</li></ul>
+            <ul class="tags"><li>C++</li><li>TypeScript</li><li>JavaScript</li></ul>
             <a class="play" href="https://github.com/microsoft/react-native-windows">▶ Play · GitHub</a>
           </div>
         </li>
 
-        <li class="level w1" data-tags="cpp ts">
+        <li class="level w1" data-tags="cpp ts cs">
           <div class="node"><span>1</span></div>
           <span class="start-flag">Start</span>
           <div class="tile">
@@ -152,7 +168,7 @@
             <h3>WinUI</h3>
             <p class="years">2017 – 2022</p>
             <p>The native UI framework for Windows. I shipped NavigationView, Acrylic, Reveal, and the Japanese-era CalendarView in Windows 10 and 11.</p>
-            <ul class="tags"><li>C++</li><li>TypeScript</li></ul>
+            <ul class="tags"><li>C++</li><li>C#</li><li>TypeScript</li></ul>
             <a class="play" href="https://github.com/microsoft/microsoft-ui-xaml">▶ Play · GitHub</a>
           </div>
         </li>
