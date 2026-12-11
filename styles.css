@@ -106,7 +106,9 @@ section h2 + .section-sub { margin-top: -12px; }
 .timeline h3 { margin: 0; font-size: 17px; }
 .timeline .when { color: var(--muted); font-size: 14px; }
 .timeline ul { margin: 8px 0 0; padding-left: 18px; }
-.timeline ul li { margin-bottom: 4px; }
+.timeline ul li { margin-bottom: 6px; }
+.timeline .stack { margin: 4px 0 0; font-size: 13px; font-weight: 600; color: var(--accent); }
+.edu { color: var(--muted); font-size: 15px; margin: 8px 0 0; }
 
 /* Skills */
 .skills { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
@@ -160,6 +162,7 @@ section h2 + .section-sub { margin-top: -12px; }
 
 .level { position: relative; display: flex; flex-direction: column; align-items: center; transition: opacity .2s, filter .2s; }
 .level { --c: var(--accent); }
+.level.w0 { --c: #d97706; }
 .level.w1 { --c: #3b82f6; }
 .level.w2 { --c: #10b981; }
 .level.w3 { --c: #8b5cf6; }
