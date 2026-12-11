@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Canhua Li — AI Agents & Evaluation Engineer</title>
   <meta name="description" content="Canhua Li: senior engineer who builds enterprise AI agents and proves they work. 10 years at Microsoft across Copilot agents, Viva Goals, WSL, and WinUI.">
-  <link rel="stylesheet" href="styles.css?v=4">
+  <link rel="stylesheet" href="styles.css?v=5">
 </head>
 <body>
 
@@ -48,7 +48,7 @@
       <div>
         <p class="eyebrow">Career mode</p>
         <h2 id="levels-title">Level select</h2>
-        <p class="section-sub">Everything here shipped and is public. Pick a level to open it. Levels run from 2017 to now.</p>
+        <p class="section-sub">Everything here shipped and is public. Follow the trail from today back to where it started in 2017. Pick an island to open it.</p>
       </div>
       <div class="xp" aria-label="Progress: 6 levels cleared, 1 in progress">
         <div class="xp-label"><span>XP</span><span>6 / 7 cleared</span></div>
@@ -64,81 +64,9 @@
       <button type="button" class="chip" data-filter="cpp">C++</button>
     </div>
 
-    <div class="map-wrap">
-      <button type="button" class="map-arrow prev" aria-label="Scroll to earlier levels">◀</button>
-      <ol class="map" id="level-map">
-
-        <li class="level w1" data-tags="cpp ts">
-          <div class="node"><span>1</span></div>
-          <div class="tile">
-            <div class="tile-top"><span class="world">World 1 · Windows</span><span class="stars" aria-label="Cleared">★★★</span></div>
-            <h3>WinUI</h3>
-            <p class="years">2017 – 2022</p>
-            <p>The native UI framework for Windows. I shipped NavigationView, Acrylic, Reveal, and the Japanese-era CalendarView in Windows 10 and 11.</p>
-            <ul class="tags"><li>C++</li><li>TypeScript</li></ul>
-            <a class="play" href="https://github.com/microsoft/microsoft-ui-xaml">▶ Play · GitHub</a>
-          </div>
-        </li>
-
-        <li class="level w1" data-tags="cpp ts">
-          <div class="node"><span>2</span></div>
-          <div class="tile">
-            <div class="tile-top"><span class="world">World 1 · Windows</span><span class="stars" aria-label="Cleared">★★★</span></div>
-            <h3>React Native for Windows</h3>
-            <p class="years">2019 – 2020</p>
-            <p>I built its first JavaScript E2E test framework and added W3C support to WinAppDriver.</p>
-            <ul class="tags"><li>C++</li><li>TypeScript</li></ul>
-            <a class="play" href="https://github.com/microsoft/react-native-windows">▶ Play · GitHub</a>
-          </div>
-        </li>
-
-        <li class="level w1" data-tags="ts">
-          <div class="node"><span>3</span></div>
-          <div class="tile">
-            <div class="tile-top"><span class="world">World 1 · Windows</span><span class="stars" aria-label="Cleared">★★★</span></div>
-            <h3>Adaptive Cards</h3>
-            <p class="years">2021 – 2022</p>
-            <p>An open card format for UI snippets in Teams, Outlook, and Windows. I worked on its early development.</p>
-            <ul class="tags"><li>TypeScript</li></ul>
-            <a class="play" href="https://github.com/microsoft/AdaptiveCards">▶ Play · GitHub</a>
-          </div>
-        </li>
-
-        <li class="level w2" data-tags="fullstack">
-          <div class="node"><span>4</span></div>
-          <div class="tile">
-            <div class="tile-top"><span class="world">World 2 · Full stack</span><span class="stars" aria-label="Cleared">★★★</span></div>
-            <h3>Viva Goals</h3>
-            <p class="years">2022 – 2024</p>
-            <p>OKR software for Microsoft 365. I led the Azure DevOps extension from design to public release, and built the notifications platform.</p>
-            <ul class="tags"><li>Full stack</li><li>Ruby</li></ul>
-            <a class="play" href="https://learn.microsoft.com/en-us/viva/goals/intro-to-ms-viva-goals">▶ Play · Microsoft Learn</a>
-          </div>
-        </li>
-
-        <li class="level w3" data-tags="ai">
-          <div class="node"><span>5</span></div>
-          <div class="tile">
-            <div class="tile-top"><span class="world">World 3 · AI agents</span><span class="stars" aria-label="Cleared">★★★</span></div>
-            <h3>Employee Self-Service Agent</h3>
-            <p class="years">2024 – 2026</p>
-            <p>A Microsoft 365 Copilot agent for HR and IT help. I built its LLM-as-judge test infrastructure and drove quality across 5 teams.</p>
-            <ul class="tags"><li>AI agent</li><li>LLM eval</li></ul>
-            <a class="play" href="https://learn.microsoft.com/en-us/copilot/employee-self-service/declarative-agent-overview">▶ Play · Microsoft Learn</a>
-          </div>
-        </li>
-
-        <li class="level w3" data-tags="ai">
-          <div class="node"><span>6</span></div>
-          <div class="tile">
-            <div class="tile-top"><span class="world">World 3 · AI agents</span><span class="stars" aria-label="Cleared">★★★</span></div>
-            <h3>Workforce Insights Agent</h3>
-            <p class="years">2024 – 2026</p>
-            <p>A Copilot agent that answers questions about an organization. Accuracy went from 80% to 95%, and it serves tens of thousands of requests a day.</p>
-            <ul class="tags"><li>AI agent</li><li>Backend</li></ul>
-            <a class="play" href="https://learn.microsoft.com/en-us/copilot/manage/workforce-insights-agent">▶ Play · Microsoft Learn</a>
-          </div>
-        </li>
+    <div class="map" id="level-map">
+      <svg class="trail" aria-hidden="true"><path d=""/></svg>
+      <ol class="islands">
 
         <li class="level w4 current" data-tags="ai">
           <div class="node"><span>7</span></div>
@@ -156,8 +84,80 @@
           </div>
         </li>
 
+        <li class="level w3" data-tags="ai">
+          <div class="node"><span>6</span></div>
+          <div class="tile">
+            <div class="tile-top"><span class="world">World 3 · AI agents</span><span class="stars" aria-label="Cleared">★★★</span></div>
+            <h3>Workforce Insights Agent</h3>
+            <p class="years">2024 – 2026</p>
+            <p>A Copilot agent that answers questions about an organization. Accuracy went from 80% to 95%, and it serves tens of thousands of requests a day.</p>
+            <ul class="tags"><li>AI agent</li><li>Backend</li></ul>
+            <a class="play" href="https://learn.microsoft.com/en-us/copilot/manage/workforce-insights-agent">▶ Play · Microsoft Learn</a>
+          </div>
+        </li>
+
+        <li class="level w3" data-tags="ai">
+          <div class="node"><span>5</span></div>
+          <div class="tile">
+            <div class="tile-top"><span class="world">World 3 · AI agents</span><span class="stars" aria-label="Cleared">★★★</span></div>
+            <h3>Employee Self-Service Agent</h3>
+            <p class="years">2024 – 2026</p>
+            <p>A Microsoft 365 Copilot agent for HR and IT help. I built its LLM-as-judge test infrastructure and drove quality across 5 teams.</p>
+            <ul class="tags"><li>AI agent</li><li>LLM eval</li></ul>
+            <a class="play" href="https://learn.microsoft.com/en-us/copilot/employee-self-service/declarative-agent-overview">▶ Play · Microsoft Learn</a>
+          </div>
+        </li>
+
+        <li class="level w2" data-tags="fullstack">
+          <div class="node"><span>4</span></div>
+          <div class="tile">
+            <div class="tile-top"><span class="world">World 2 · Full stack</span><span class="stars" aria-label="Cleared">★★★</span></div>
+            <h3>Viva Goals</h3>
+            <p class="years">2022 – 2024</p>
+            <p>OKR software for Microsoft 365. I led the Azure DevOps extension from design to public release, and built the notifications platform.</p>
+            <ul class="tags"><li>Full stack</li><li>Ruby</li></ul>
+            <a class="play" href="https://learn.microsoft.com/en-us/viva/goals/intro-to-ms-viva-goals">▶ Play · Microsoft Learn</a>
+          </div>
+        </li>
+
+        <li class="level w1" data-tags="ts">
+          <div class="node"><span>3</span></div>
+          <div class="tile">
+            <div class="tile-top"><span class="world">World 1 · Windows</span><span class="stars" aria-label="Cleared">★★★</span></div>
+            <h3>Adaptive Cards</h3>
+            <p class="years">2021 – 2022</p>
+            <p>An open card format for UI snippets in Teams, Outlook, and Windows. I worked on its early development.</p>
+            <ul class="tags"><li>TypeScript</li></ul>
+            <a class="play" href="https://github.com/microsoft/AdaptiveCards">▶ Play · GitHub</a>
+          </div>
+        </li>
+
+        <li class="level w1" data-tags="cpp ts">
+          <div class="node"><span>2</span></div>
+          <div class="tile">
+            <div class="tile-top"><span class="world">World 1 · Windows</span><span class="stars" aria-label="Cleared">★★★</span></div>
+            <h3>React Native for Windows</h3>
+            <p class="years">2019 – 2020</p>
+            <p>I built its first JavaScript E2E test framework and added W3C support to WinAppDriver.</p>
+            <ul class="tags"><li>C++</li><li>TypeScript</li></ul>
+            <a class="play" href="https://github.com/microsoft/react-native-windows">▶ Play · GitHub</a>
+          </div>
+        </li>
+
+        <li class="level w1" data-tags="cpp ts">
+          <div class="node"><span>1</span></div>
+          <span class="start-flag">Start</span>
+          <div class="tile">
+            <div class="tile-top"><span class="world">World 1 · Windows</span><span class="stars" aria-label="Cleared">★★★</span></div>
+            <h3>WinUI</h3>
+            <p class="years">2017 – 2022</p>
+            <p>The native UI framework for Windows. I shipped NavigationView, Acrylic, Reveal, and the Japanese-era CalendarView in Windows 10 and 11.</p>
+            <ul class="tags"><li>C++</li><li>TypeScript</li></ul>
+            <a class="play" href="https://github.com/microsoft/microsoft-ui-xaml">▶ Play · GitHub</a>
+          </div>
+        </li>
+
       </ol>
-      <button type="button" class="map-arrow next" aria-label="Scroll to later levels">▶</button>
     </div>
   </section>
 
@@ -360,19 +360,62 @@
 <script>
 (function () {
   var map = document.getElementById('level-map');
-  document.querySelector('.map-arrow.prev').addEventListener('click', function () { map.scrollBy({ left: -map.clientWidth * 0.8, behavior: 'smooth' }); });
-  document.querySelector('.map-arrow.next').addEventListener('click', function () { map.scrollBy({ left: map.clientWidth * 0.8, behavior: 'smooth' }); });
+  var list = map.querySelector('.islands');
+  var levels = Array.prototype.slice.call(list.querySelectorAll('.level'));
+  var path = map.querySelector('.trail path');
+  var svg = map.querySelector('.trail');
+
+  function layout() {
+    var w = list.clientWidth;
+    var cols = w >= 880 ? 3 : w >= 560 ? 2 : 1;
+    list.style.gridTemplateColumns = 'repeat(' + cols + ', minmax(0, 1fr))';
+    levels.forEach(function (lv, i) {
+      var row = Math.floor(i / cols), pos = i % cols;
+      var col = row % 2 === 0 ? pos : cols - 1 - pos;   // serpentine: wind back and forth
+      lv.style.gridRow = String(row + 1);
+      lv.style.gridColumn = String(col + 1);
+      lv.classList.toggle('offset-l', cols === 1 && i % 2 === 0);
+      lv.classList.toggle('offset-r', cols === 1 && i % 2 === 1);
+    });
+    drawTrail();
+  }
+
+  function drawTrail() {
+    var box = map.getBoundingClientRect();
+    svg.setAttribute('width', box.width);
+    svg.setAttribute('height', box.height);
+    var pts = levels.map(function (lv) {
+      var r = lv.querySelector('.node').getBoundingClientRect();
+      return { x: r.left + r.width / 2 - box.left, y: r.top + r.height / 2 - box.top };
+    });
+    var d = 'M' + pts[0].x + ' ' + pts[0].y;
+    for (var i = 1; i < pts.length; i++) {
+      var a = pts[i - 1], b = pts[i];
+      if (Math.abs(a.y - b.y) < 4) {
+        // same row: gentle wave
+        var mx = (a.x + b.x) / 2;
+        d += ' Q' + mx + ' ' + (a.y + (i % 2 ? -36 : 36)) + ' ' + b.x + ' ' + b.y;
+      } else {
+        // row change: swing out around the edge like a roundabout
+        var dy = b.y - a.y, bulge = Math.abs(a.x - b.x) < 40 ? (a.x > box.width / 2 ? 1 : -1) * 90 : 0;
+        d += ' C' + (a.x + bulge) + ' ' + (a.y + dy * 0.55) + ' ' + (b.x + bulge) + ' ' + (b.y - dy * 0.55) + ' ' + b.x + ' ' + b.y;
+      }
+    }
+    path.setAttribute('d', d);
+  }
+
+  layout();
+  window.addEventListener('resize', layout);
+  window.addEventListener('load', drawTrail);
+
   document.querySelectorAll('.filters .chip').forEach(function (chip) {
     chip.addEventListener('click', function () {
       var f = chip.dataset.filter;
       document.querySelectorAll('.filters .chip').forEach(function (c) { c.classList.toggle('active', c === chip); });
-      var first = null;
-      document.querySelectorAll('.level').forEach(function (lv) {
+      levels.forEach(function (lv) {
         var on = f === 'all' || lv.dataset.tags.split(' ').indexOf(f) !== -1;
         lv.classList.toggle('locked', !on);
-        if (on && !first) first = lv;
       });
-      if (first) map.scrollTo({ left: first.offsetLeft - map.offsetLeft - 8, behavior: 'smooth' });
     });
   });
 })();
